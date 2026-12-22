@@ -1,0 +1,3 @@
+- insert:
+    - id: dune-skin
+      name: '@local/dune-skin'
