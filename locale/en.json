@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Dune skin",
-    "description": "Recolors the Web interface around the Dune films: sunlit sand, spice copper, and deep umber night, with an original procedural dune-and-planet wallpaper in day and dusk grades plus a faint film grain and a sandworm banner in the local-build sidebar brand. Follows the Light, Dark, and System appearance setting. Active while this plugin is enabled; disable its row in Plugins to restore the standard look."
+    "description": "Recolors the Web interface around the Dune films: sunlit sand, spice copper, and deep umber night, with an original procedural dune-and-planet wallpaper in day and dusk grades plus a faint film grain, a sandworm banner in the local-build sidebar brand, and an original Bene Gesserit portrait with the Litany sentence “La peur est le tueur de l'esprit.” in the new-session hero. Follows the Light, Dark, and System appearance setting. Active while this plugin is enabled; disable its row in Plugins to restore the standard look."
   }
 }
