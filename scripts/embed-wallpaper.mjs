@@ -10,7 +10,7 @@ const targets = [
   { name: 'WALLPAPER_LIGHT', file: 'arrakis-day.webp', mime: 'image/webp' },
   { name: 'WALLPAPER_DARK', file: 'arrakis-dusk.webp', mime: 'image/webp' },
   { name: 'SANDWORM_BANNER', file: 'sandworm-banner.webp', mime: 'image/webp' },
-  { name: 'BENE_GESSERIT_PORTRAIT', file: 'bene-gesserit-portrait.svg', mime: 'image/svg+xml' },
+  { name: 'BENE_GESSERIT_PORTRAIT', file: 'bene-gesserit-portrait.webp', mime: 'image/webp' },
 ];
 
 let source = await readFile(clientPath, 'utf8');
