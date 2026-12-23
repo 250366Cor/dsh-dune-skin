@@ -8,7 +8,7 @@ Le portrait `bene-gesserit-portrait.webp` est une image photoréaliste généré
 - Aucune attribution n'est requise pour leur utilisation ou leur redistribution.
 - Les illustrations sont des créations originales : elles ne reprennent aucune image existante. La phrase « La peur est le tueur de l'esprit. » affichée dans le héros est une courte citation de *Dune* (Frank Herbert) ; elle n'est pas incluse dans cette dédicace.
 
-Le code du plugin (`client.js`, `index.js`, les manifestes, etc.) n'est pas couvert par cette dédicace ; aucune licence n'est accordée pour ce code dans ce dépôt.
+Le code du plugin (`client.js`, `index.js`, les manifestes, etc.) n'est pas couvert par cette dédicace ; il est publié sous licence MIT, voir `../LICENSE`.
 
 ## English
 
@@ -20,4 +20,4 @@ The `bene-gesserit-portrait.webp` portrait is a photorealistic image generated b
 - No attribution is required to use or redistribute them.
 - The artwork is original and does not reuse any existing image. The sentence « La peur est le tueur de l'esprit. » shown in the hero is a short quotation from *Dune* (Frank Herbert); it is not included in this dedication.
 
-The plugin code (`client.js`, `index.js`, manifests, etc.) is not covered by this dedication; no license is granted for that code in this repository.
+The plugin code (`client.js`, `index.js`, manifests, etc.) is not covered by this dedication; it is licensed under MIT, see `../LICENSE`.

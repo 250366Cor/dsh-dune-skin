@@ -2,6 +2,7 @@
   "name": "@local/dune-skin",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "description": "Dune-inspired desert palette, original wallpaper, sandworm sidebar banner, photorealistic Bene Gesserit hero portrait with Litany quote, and film grain for the DSH Web interface.",
   "type": "module",
   "exports": {
