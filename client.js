@@ -279,9 +279,10 @@ body[data-ds-dark-theme] [data-conversation-scroll] {
 
 /* Sidebar brand. The local-build fallback is the only brand-name variant that
    carries data-copy-version inside the slot, so official branding is left
-   untouched. The worm banner is 2/3 of the sidebar width: the logo row's
-   content box is the sidebar minus the root padding (16px) and its own left
-   padding (8px), hence the cqw adjustment. */
+   untouched. In that fallback the DeepSeek whale mark is hidden and the worm
+   banner heads the column. The banner is 2/3 of the sidebar width: the logo
+   row's content box is the sidebar minus the root padding (16px) and its own
+   left padding (8px), hence the cqw adjustment. */
 :root body div[data-window-drag]:has([data-slot="sidebar.brand.name"] [data-copy-version]) {
   container-type: inline-size;
   height: auto;
@@ -293,7 +294,7 @@ body[data-ds-dark-theme] [data-conversation-scroll] {
   gap: 3px;
 }
 :root body span:has(> span > [data-slot="sidebar.brand.name"] [data-copy-version]) > span:has(> [data-slot="sidebar.brand.mark"]) {
-  margin-top: 6px;
+  display: none;
 }
 :root body span:has(> [data-slot="sidebar.brand.name"] [data-copy-version]) {
   height: auto;
