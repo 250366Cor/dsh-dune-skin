@@ -1,4 +1,4 @@
-/** Re-embed assets/arrakis-day.webp and assets/arrakis-dusk.webp into client.js. */
+/** Re-embed the wallpaper pairs and the sandworm banner into client.js. */
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
@@ -9,6 +9,7 @@ const clientPath = path.join(root, 'client.js');
 const targets = [
   ['WALLPAPER_LIGHT', 'arrakis-day.webp'],
   ['WALLPAPER_DARK', 'arrakis-dusk.webp'],
+  ['SANDWORM_BANNER', 'sandworm-banner.webp'],
 ];
 
 let source = await readFile(clientPath, 'utf8');
@@ -20,4 +21,4 @@ for (const [name, file] of targets) {
   source = source.replace(marker, `const ${name} = '${dataUrl}';`);
 }
 await writeFile(clientPath, source);
-console.log(`Embedded ${targets.length} wallpaper images into client.js`);
+console.log(`Embedded ${targets.length} images into client.js`);

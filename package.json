@@ -2,7 +2,7 @@
   "name": "@local/dune-skin",
   "version": "1.0.0",
   "private": true,
-  "description": "Dune-inspired desert palette, original dune-and-planet wallpaper, and film grain for the DSH Web interface.",
+  "description": "Dune-inspired desert palette, original wallpaper, sandworm sidebar banner, and film grain for the DSH Web interface.",
   "type": "module",
   "exports": {
     ".": "./index.js",
